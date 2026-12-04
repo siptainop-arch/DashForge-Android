@@ -1,0 +1,6 @@
+{
+  "name": "DashForge",
+  "description": "An installable, offline-ready Geometry Dash rhythm platformer with 60fps physics, vehicle portals, practice checkpoints, icon garage, and custom level editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
